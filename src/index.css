@@ -1,0 +1,33 @@
+@import "tailwindcss";
+
+@layer base {
+  html,
+  body,
+  #root {
+    width: 100%;
+    height: 100%;
+    margin: 0;
+    padding: 0;
+    overflow: hidden;
+    font-family: 'Cairo', system-ui, -apple-system, sans-serif;
+    touch-action: none;
+    user-select: none;
+    -webkit-user-select: none;
+  }
+}
+
+.font-numeric {
+  font-family: 'Chakra Petch', 'Cairo', monospace;
+  font-variant-numeric: tabular-nums;
+}
+
+.hud-text-stroke {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 3px rgba(10, 15, 28, 0.9);
+  text-shadow: 0 3px 0 rgba(10, 15, 28, 0.85);
+}
+
+.hud-kicker-stroke {
+  paint-order: stroke fill;
+  -webkit-text-stroke: 2px rgba(10, 15, 28, 0.85);
+}
