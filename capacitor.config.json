@@ -1,0 +1,14 @@
+{
+  "appId": "com.metrorush.subwaygame",
+  "appName": "سباق المترو",
+  "webDir": "dist",
+  "server": {
+    "androidScheme": "https"
+  },
+  "android": {
+    "backgroundColor": "#020617",
+    "allowMixedContent": false,
+    "captureInput": true,
+    "webContentsDebuggingEnabled": false
+  }
+}

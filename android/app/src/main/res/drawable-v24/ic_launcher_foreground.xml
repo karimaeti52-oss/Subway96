@@ -1,0 +1,33 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Railway track perspective -->
+    <path
+        android:fillColor="#475569"
+        android:pathData="M24,84 L38,66 L70,66 L84,84 Z" />
+    <!-- Subway train body -->
+    <path
+        android:fillColor="#DC2626"
+        android:pathData="M34,26 C34,22.7 36.7,20 40,20 L68,20 C71.3,20 74,22.7 74,26 L74,64 C74,67.3 71.3,70 68,70 L40,70 C36.7,70 34,67.3 34,64 Z" />
+    <!-- Train roof highlight -->
+    <path
+        android:fillColor="#F8FAFC"
+        android:pathData="M39,22 L69,22 L69,26 L39,26 Z" />
+    <!-- Windshield -->
+    <path
+        android:fillColor="#0F172A"
+        android:pathData="M39,30 L69,30 L69,48 L39,48 Z" />
+    <!-- Gold speed stripe -->
+    <path
+        android:fillColor="#FACC15"
+        android:pathData="M34,51 L74,51 L74,55 L34,55 Z" />
+    <!-- Twin headlights -->
+    <path
+        android:fillColor="#FEF08A"
+        android:pathData="M43,62 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+    <path
+        android:fillColor="#FEF08A"
+        android:pathData="M65,62 m-4,0 a4,4 0 1,0 8,0 a4,4 0 1,0 -8,0" />
+</vector>

@@ -1,0 +1,7 @@
+<?xml version='1.0' encoding='utf-8'?>
+<resources>
+    <string name="app_name">سباق المترو</string>
+    <string name="title_activity_main">سباق المترو</string>
+    <string name="package_name">com.metrorush.subwaygame</string>
+    <string name="custom_url_scheme">com.metrorush.subwaygame</string>
+</resources>
